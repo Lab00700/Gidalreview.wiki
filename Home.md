@@ -56,3 +56,72 @@ We plan to provide it to users through two methods.
 Due to the system we will build in the future, both the psychological burden and the cost burden of review events and rating terrorism experienced by companies will be reduced,
 Consumers expect to use delivery apps more quickly and accurately through credible reviews and ratings.
 
+***
+###Team Meeting Time : 
+every Wednesday and Sunday
+***
+
+
+***
+###Crawling
+
+yogiyo review crawling using selenium and beautifulSoup
+Total 4000 review about 4 population stores.
+
+Crawling Target Data
+[Store Information]
+- Name
+- Total Horoscope(Recommended, taste, quantity, delivery)
+- Review Event Notice(CEO’s Notification)
+
+[Review]
+- Star Rating for each Review (taste,quantity, delivery)
+- Review Content
+- Order menu
+
+
+***
+###Preprocessing
+
+Using pykospacing library ( spacing preprocessing )
+Removed all special characters like emotions.
+
+
+***
+###Analyze word frequency
+
+Using the Okt(Open Korean Text) class from the KoNLPy library
+The review was tokenized using a Korean morpheme analyzer. 
+To determine the frequency of words, the top words were visualized through bar graphs.
+
+Results -> Five words were selected to imply participation in the review event and calculated the frequency at which each word appeared out of 4000 reviews. As a result, you can see 523 words in total
+
+
+***
+### Review Sentiment Analysis
+
+We used the BERT model and the koBERT model to sentiment analysis of 4000 collected data.
+
+The result -> accuracy was very high at 96%, but the test sentence showed that the result was not properly trained. There are too many differences in the proportion of negative and positive data (too few negative data).
+
+
+***
+### Photo anlaysis
+
+Using Tesseract OCR
+Target Image : with "서비스 왔어요" stickers
+
+image preprocess :
+Using OpenCV
+Using canny to divide regions according to image shading
+Cut only the area with review stickers
+Using adaptiveThreshold
+Noise cancellation using Gaussian filters
+Morphology operations CLOSE and OPEN to eliminate secondary noise
+Change value of blocksize (repeat)
+
+Result -> It has been confirmed that "서비스 왔어요" is correctly recognized when blockSize is between 429 and 451.
+it is necessary to recognize and designate review event participation stickers in the original photo and separate them separately.
+***
+
+
