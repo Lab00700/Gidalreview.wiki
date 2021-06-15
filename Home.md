@@ -95,10 +95,13 @@ Removed all special characters like emotions.
 ### Analyze word frequency
 
 Using the Okt(Open Korean Text) class from the KoNLPy library
+
 The review was tokenized using a Korean morpheme analyzer. 
+
 To determine the frequency of words, the top words were visualized through bar graphs.
 
-Results -> Five words were selected to imply participation in the review event and calculated the frequency at which each word appeared out of 4000 reviews. As a result, you can see 523 words in total
+Result -> Five words were selected to imply participation in the review event and calculated the frequency at which each word appeared out of 4000 reviews. 
+As a result, you can see 523 words in total
 
 
 ***
@@ -106,7 +109,8 @@ Results -> Five words were selected to imply participation in the review event a
 
 We used the BERT model and the koBERT model to sentiment analysis of 4000 collected data.
 
-The result -> accuracy was very high at 96%, but the test sentence showed that the result was not properly trained. 
+Result -> accuracy was very high at 96%, but the test sentence showed that the result was not properly trained. 
+
 There are too many differences in the proportion of negative and positive data (too few negative data).
 
 
@@ -117,21 +121,22 @@ Using Tesseract OCR
 
 Target Image : with "서비스 왔어요" stickers
 
+
 image preprocess :
 
-Using OpenCV
+- Using OpenCV
 
-Using canny to divide regions according to image shading
+- Using canny to divide regions according to image shading
 
-Cut only the area with review stickers
+- Cut only the area with review stickers
 
-Using adaptiveThreshold
+- Using adaptiveThreshold
 
-Noise cancellation using Gaussian filters
+- Noise cancellation using Gaussian filters
 
-Morphology operations CLOSE and OPEN to eliminate secondary noise
+- Morphology operations CLOSE and OPEN to eliminate secondary noise
 
-Change value of blocksize (repeat)
+- Change value of blocksize (repeat)
 
 Result -> It has been confirmed that "서비스 왔어요" is correctly recognized when blockSize is between 429 and 451.
 
