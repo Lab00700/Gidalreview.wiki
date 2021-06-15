@@ -60,6 +60,7 @@ We plan to provide it to users through two methods.
 Due to the system we will build in the future, both the psychological burden and the cost burden of review events and rating terrorism experienced by companies will be reduced,
 Consumers expect to use delivery apps more quickly and accurately through credible reviews and ratings.
 
+***
 ## Implementation
 
 ### Crawling
@@ -67,6 +68,7 @@ Consumers expect to use delivery apps more quickly and accurately through credib
 yogiyo review crawling using selenium and beautifulSoup
 
 Total 4000 review about 4 population stores.
+
 
 Crawling Target Data
 
