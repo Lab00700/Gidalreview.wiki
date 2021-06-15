@@ -27,3 +27,31 @@ Therefore, we propose a review improvement system to solve the problems of compa
 
 ***
 
+## IDEA
+1. Extract words in reviews 
+Extract words that indicate participation in events from reviews
+2. Extract words in notice
+Extract the menu paid as a service from the notice for each company
+3. Image analysis through OCR 
+Image analysis indicating that it is a service payment item
+4. Sentiment analysis
+Evaluate reliability through sentiment analysis of each review
+
+***
+
+## Objective
+Based on the ideas presented above, the goal of our project is to build a review improvement system that only provides credible reviews.
+
+***
+
+## Deployment plan
+We plan to provide it to users through two methods.
+PC program using Python language
+Mobile app
+
+***
+
+## Expected effect
+Due to the system we will build in the future, both the psychological burden and the cost burden of review events and rating terrorism experienced by companies will be reduced,
+Consumers expect to use delivery apps more quickly and accurately through credible reviews and ratings.
+
