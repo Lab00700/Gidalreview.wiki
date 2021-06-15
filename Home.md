@@ -11,7 +11,12 @@
 임채윤 lcu1027@gmail.com  
 장지아 ghdwndi013@gmail.com
 
+***
+## Team meeting schedule
+* During the semester: Every Wednesday at 7pm, every Sunday at 9pm
+* During vacation: to be adjusted later
 
+***
 ***
 ## Overview  
 ### This project is a graduation project from the Department of Software at Gachon University.  
@@ -55,11 +60,6 @@ We plan to provide it to users through two methods.
 ## Expected effect
 Due to the system we will build in the future, both the psychological burden and the cost burden of review events and rating terrorism experienced by companies will be reduced,
 Consumers expect to use delivery apps more quickly and accurately through credible reviews and ratings.
-
-***
-### Team Meeting Time : 
-every Wednesday and Sunday
-***
 
 ## Implementation
 ***
