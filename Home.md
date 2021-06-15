@@ -28,13 +28,13 @@ Therefore, we propose a review improvement system to solve the problems of compa
 ***
 
 ## IDEA
-1. Extract words in reviews 
+* 1. Extract words in reviews   
 Extract words that indicate participation in events from reviews
-2. Extract words in notice
+* 2. Extract words in notice  
 Extract the menu paid as a service from the notice for each company
-3. Image analysis through OCR 
+* 3. Image analysis through OCR   
 Image analysis indicating that it is a service payment item
-4. Sentiment analysis
+* 4. Sentiment analysis  
 Evaluate reliability through sentiment analysis of each review
 
 ***
@@ -45,9 +45,9 @@ Based on the ideas presented above, the goal of our project is to build a review
 ***
 
 ## Deployment plan
-We plan to provide it to users through two methods.
-PC program using Python language
-Mobile app
+We plan to provide it to users through two methods.  
+* 1. PC program using Python language 
+* 2. Mobile app
 
 ***
 
