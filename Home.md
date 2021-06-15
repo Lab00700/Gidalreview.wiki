@@ -12,9 +12,9 @@
 
 
 ***
-## Overview
-This project is a graduation project from the Department of Software at Gachon University.  
-
+## Overview  
+### This project is a graduation project from the Department of Software at Gachon University.  
+  
 As the untact culture increased in the aftermath of COVID-19, the delivery service naturally expanded significantly.  
 The number of companies registered in the delivery app has increased, and the number of customers who receive food by ordering has also increased.
 However, this is causing problems such as black consumers and review agencies.  
