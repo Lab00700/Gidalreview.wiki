@@ -81,14 +81,14 @@ Crawling Target Data
 
 
 ***
-###Preprocessing
+### Preprocessing
 
 Using pykospacing library ( spacing preprocessing )
 Removed all special characters like emotions.
 
 
 ***
-###Analyze word frequency
+### Analyze word frequency
 
 Using the Okt(Open Korean Text) class from the KoNLPy library
 The review was tokenized using a Korean morpheme analyzer. 
