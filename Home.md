@@ -57,13 +57,13 @@ Due to the system we will build in the future, both the psychological burden and
 Consumers expect to use delivery apps more quickly and accurately through credible reviews and ratings.
 
 ***
-###Team Meeting Time : 
+### Team Meeting Time : 
 every Wednesday and Sunday
 ***
 
-
+## Implementation
 ***
-###Crawling
+### Crawling
 
 yogiyo review crawling using selenium and beautifulSoup
 Total 4000 review about 4 population stores.
