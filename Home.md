@@ -17,7 +17,6 @@
 * During vacation: to be adjusted later
 
 ***
-***
 ## Overview  
 ### This project is a graduation project from the Department of Software at Gachon University.  
   
