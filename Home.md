@@ -1,7 +1,7 @@
 ***
 
 # 기달리뷰 Project  
-**기달리뷰implies that we will improve the review, so wait!**
+**'기달리뷰' implies that we will improve the review, so wait!**
 ***
 
 ### Member information 
