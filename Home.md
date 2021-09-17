@@ -12,9 +12,9 @@
 * 장지아 ghdwndi013@gmail.com
 
 ***
-## Team meeting schedule
-* During the semester: Every Wednesday at 7pm, every Sunday at 9pm
-* During vacation: to be adjusted later
+## Team meeting schedule 
+* During the semester 1: Every Wednesday at 7pm, every Sunday at 9pm
+* During the semester 2: Every Monday at 6pm, every Friday at 5pm
 
 ***
 ## Overview  
