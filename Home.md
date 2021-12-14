@@ -2,7 +2,7 @@
 
 # 기달리뷰 Project  
 
-![main](./git_img/main.png)
+<img src="/git_img/main.PNG">
 
 **'기달리뷰' implies that we will improve the review, so wait!**
 
@@ -57,7 +57,7 @@ Consumers expect to use delivery apps more quickly and accurately through credib
 
 ## System structure
 
-![system_structure](./git_img/system_structure.png)
+<img src="/git_img/system_structure.PNG">
 
 It's the overall structure of the "기달리뷰" system. 
 
@@ -107,7 +107,7 @@ The review analyzer brings restaurant information and reviews stored in the data
 
 * [Finding Similar reviews]
 
-![similar_review](./git_img/similar_review.png)
+<img src="/git_img/similar_review.PNG">
 
 The process of obtaining similar reviews is as follows.
 
@@ -124,7 +124,7 @@ Sort in order of high similarity.
 
 * [Star ratings prediction model]
 
-![star_prediction](/git_img/star_prediction.png)
+<img src="/git_img/star_prediction.PNG">
 
 We checked which words were detected in each review to derive the prediction star ratings of the review, and how often each word was used. 
 
@@ -136,7 +136,7 @@ The word dictionary was created using TF-IDF techniques.
 
 * [Review Event Prediction Model]
 
-![review_event_prediction](./git_img/review_event_prediction.png)
+<img src="/git_img/review_event_prediction.PNG">
 
 By predicting the participation in the review event as high and low, a filtering function and alignment function were implemented that only the selected prediction results can be viewed using the prediction results.
 
@@ -151,8 +151,8 @@ Train the KoELECTRA model with the collected data.
 
 * [Review visualization]
 
-![bar_graph](./git_img/bar_graph.png)
-![wordcloud](./git_img/wordcloud.png)
+<img src="/git_img/bar_graph.PNG">
+<img src="/git_img/wordcloud.PNG">
 
 Using the Matplotlib library provided by Python.
 
