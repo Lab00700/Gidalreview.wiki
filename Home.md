@@ -1,7 +1,12 @@
 ***
 
 # 기달리뷰 Project  
+
+![system_structure](./git_img/main.png)
+
 **'기달리뷰' implies that we will improve the review, so wait!**
+
+
 ***
 
 ### Member information 
@@ -11,12 +16,17 @@
 * 장지아 ghdwndi013@gmail.com
 
 ***
+
 ## Team meeting schedule 
 * During the semester 1: Every Wednesday at 7pm, every Sunday at 9pm
 * During the semester 2: Every Monday at 6pm, every Friday at 5pm
 
+
 ***
+
+
 ## Overview  
+
 ### This project is a graduation project from the Department of Software at Gachon University.  
   
 As the untact culture increased in the aftermath of COVID-19, the delivery service naturally expanded significantly.  
@@ -29,22 +39,12 @@ In a delivery app that has grown with the advantage of being able to trust and o
 
 Therefore, we propose a review improvement system to solve the problems of companies and consumers who use delivery apps.
 
-***
 
-## IDEA
-* Extract words in reviews   
-Extract words that indicate participation in events from reviews
-* Extract words in notice  
-Extract the menu paid as a service from the notice for each company
-* Image analysis through OCR   
-Image analysis indicating that it is a service payment item
-* Sentiment analysis  
-Evaluate reliability through sentiment analysis of each review
 ***
-
 
 ## Objective
 Based on the ideas presented above, the goal of our project is to build a review improvement system that only provides credible reviews.
+
 
 ***
 
@@ -54,7 +54,9 @@ Consumers expect to use delivery apps more quickly and accurately through credib
 
 
 ***
+
 ## System structure
+
 ![system_structure](./git_img/system_structure.png)
 
 It's the overall structure of the "기달리뷰" system. 
@@ -68,7 +70,6 @@ FTP servers built on web servers help you analyze reviews and access data to pro
 The user enters the URL of the company that wants to analyze the review through the web browser. 
 
 The web page data of the URL is crawled by the crawling automation system, and the review is analyzed through a review analyzer, and the user can check it through the website produced.
-
 
 ***
 
@@ -102,7 +103,11 @@ Crawling Target Data
 ### Review analyzer
 The review analyzer brings restaurant information and reviews stored in the database to process natural language using a pre-produced word dictionary, and gives predictive ratings, possibility of participating in review events, and keyword analysis results through implemented models and algorithms.
 
-* Finding Similar reviews
+
+* [Finding Similar reviews]
+
+![system_structure](./git_img/similar_review.png)
+
 The process of obtaining similar reviews is as follows.
 
 Vectorize the tokenized word through the Word2Vec technique.
@@ -114,58 +119,53 @@ Find cosine similarity between reviews.
 Sort in order of high similarity.
 
 
-* Star ratings prediction model
+
+* [Star ratings prediction model]
+
+![system_structure](./git_img/star_prediction.png)
+
+We checked which words were detected in each review to derive the prediction star ratings of the review, and how often each word was used. 
+
+Based on restaurants, based on categories, franchises were classified and extracted into DB files in consideration of a total of three cases based on categories, and 1,3337 words could be identified in a total of 50,000 reviews.
+
+The word dictionary was created using TF-IDF techniques.
 
 
-* Review Event Prediction Model 
+* [Review Event Prediction Model]
+
+![system_structure](./git_img/review_event_prediction.png)
+
+By predicting the participation in the review event as high and low, a filtering function and alignment function were implemented that only the selected prediction results can be viewed using the prediction results.
+
 Collect 1,600 pieces of data each that participated in and did not participate in the review event.
 
 It collects data by directly determining whether to participate in the review event.
 
 Train the KoELECTRA model with the collected data.
 
-Implement a model that can determine participation in the review event.
 
 
+* [Review visualization]
 
-* Review visualization
+![system_structure](./git_img/bar_graph.png)
+![system_structure](./git_img/wordcloud.png)
+
 Using the Matplotlib library provided by Python.
 
-We implemented a pie graph representing the distribution of stars and a bar graph representing key keywords through the frequency of keywords. 
+We implemented a bar graph representing key keywords through the frequency of keywords. 
 In addition, the frequency of keywords was analyzed from the review data collected using the WordCloud library and visualized in cloud form. 
 
 Review data only extract nouns using the Open-Korea-Text Library, a preprocessing morpheme analyzer. After that, the frequency of each keyword was measured, stored in the form of a dictionary, and visualized.
 
-***
-
-### Preprocessing
-
-Using pykospacing library ( spacing preprocessing )
-
-Removed all special characters like emotions.
-
 
 ***
-### Analyze word frequency
 
-Using the Okt(Open Korean Text) class from the KoNLPy library
+## Progress plan
 
-The review was tokenized using a Korean morpheme analyzer. 
+* Winter vacation
+Before the start of the next semester, we will further review the collected data to improve the performance of deep learning models, and provide users with improved review analysis results by adding aesthetic sense and readability of the homepage through CSS, a style sheet language.
 
-To determine the frequency of words, the top words were visualized through bar graphs.
-
-Result -> Five words were selected to imply participation in the review event and calculated the frequency at which each word appeared out of 4000 reviews. 
-As a result, you can see 523 words in total
-
-
-***
-### Review Sentiment Analysis
-
-We used the BERT model and the koBERT model to sentiment analysis of 4000 collected data.
-
-Result -> accuracy was very high at 96%, but the test sentence showed that the result was not properly trained. 
-
-There are too many differences in the proportion of negative and positive data (too few negative data).
-
+* 2022 semester 1
+We will do documentation work to distribute to users, make marketing plans, and continue to supplement the system through feedback after actual distribution.
 
 ***
