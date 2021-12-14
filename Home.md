@@ -84,8 +84,8 @@ The crawling automation system is a system created by us to collect large amount
 
 - Total 50000 review about 20 population stores.
 
-
-Crawling Target Data
+<br>
+**Crawling Target Data**
 
 [Store Information]
 - Name
@@ -124,11 +124,11 @@ Sort in order of high similarity.
 
 * [Star ratings prediction model]
 
-![star_prediction](./git_img/star_prediction.png)
+![star_prediction](/git_img/star_prediction.png)
 
 We checked which words were detected in each review to derive the prediction star ratings of the review, and how often each word was used. 
 
-Based on restaurants, based on categories, franchises were classified and extracted into DB files in consideration of a total of three cases based on categories, and 1,3337 words could be identified in a total of 50,000 reviews.
+Based on restaurants, based on categories, franchises were classified and extracted into DB files in consideration of a total of three cases based on categories, and 13,337 words could be identified in a total of 50,000 reviews.
 
 The word dictionary was created using TF-IDF techniques.
 
@@ -166,10 +166,10 @@ Review data only extract nouns using the Open-Korea-Text Library, a preprocessin
 
 ## Progress plan
 
-* Winter vacation
+* Winter vacation <br>
 Before the start of the next semester, we will further review the collected data to improve the performance of deep learning models, and provide users with improved review analysis results by adding aesthetic sense and readability of the homepage through CSS, a style sheet language.
 
-* 2022 semester 1
+* 2022 semester 1 <br>
 We will do documentation work to distribute to users, make marketing plans, and continue to supplement the system through feedback after actual distribution.
 
 ***
