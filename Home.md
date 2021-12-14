@@ -6,7 +6,6 @@
 
 ### Member information 
  
-* 문병윤 bymun9@gmail.com  
 * 박윤재 zerglisk123@naver.com  
 * 임채윤 lcu1027@gmail.com  
 * 장지아 ghdwndi013@gmail.com
@@ -41,18 +40,11 @@ Extract the menu paid as a service from the notice for each company
 Image analysis indicating that it is a service payment item
 * Sentiment analysis  
 Evaluate reliability through sentiment analysis of each review
-
 ***
+
 
 ## Objective
 Based on the ideas presented above, the goal of our project is to build a review improvement system that only provides credible reviews.
-
-***
-
-## Deployment plan
-We plan to provide it to users through two methods.  
-* PC program using Python language 
-* Mobile app
 
 ***
 
@@ -60,14 +52,36 @@ We plan to provide it to users through two methods.
 Due to the system we will build in the future, both the psychological burden and the cost burden of review events and rating terrorism experienced by companies will be reduced,
 Consumers expect to use delivery apps more quickly and accurately through credible reviews and ratings.
 
+
 ***
-## Implementation
+## System structure
+![system_structure](./git_img/system_structure.png)
 
-### Crawling
+It's the overall structure of the "기달리뷰" system. 
 
-yogiyo review crawling using selenium and beautifulSoup
+The system consists of a crawling automation system, a web server, a database, a review analyzer, and a web page. 
 
-Total 4000 review about 4 population stores.
+The web server is a Linux-based web server built with Raspberry Pi, and we have built an online public development environment for developers using Real VNC.
+
+FTP servers built on web servers help you analyze reviews and access data to provide users.
+
+The user enters the URL of the company that wants to analyze the review through the web browser. 
+
+The web page data of the URL is crawled by the crawling automation system, and the review is analyzed through a review analyzer, and the user can check it through the website produced.
+
+
+***
+
+
+## Key features
+
+### Crawling automation system
+
+The crawling automation system is a system created by us to collect large amounts of data, and collects information on restaurants, reviews, and stars on the Yogiyo website entered through the Chrome Driver, and stores them in the database according to predetermined classification criteria such as image status, franchise status, and star rating.
+
+- yogiyo review crawling using selenium and beautifulSoup
+
+- Total 50000 review about 20 population stores.
 
 
 Crawling Target Data
@@ -81,9 +95,49 @@ Crawling Target Data
 - Star Rating for each Review (taste,quantity, delivery)
 - Review Content
 - Order menu
+- Date
 
 
 ***
+### Review analyzer
+The review analyzer brings restaurant information and reviews stored in the database to process natural language using a pre-produced word dictionary, and gives predictive ratings, possibility of participating in review events, and keyword analysis results through implemented models and algorithms.
+
+* Finding Similar reviews
+The process of obtaining similar reviews is as follows.
+
+Vectorize the tokenized word through the Word2Vec technique.
+
+Calculate the average of word vectors through the Document embedding technique.
+
+Find cosine similarity between reviews.
+
+Sort in order of high similarity.
+
+
+* Star ratings prediction model
+
+
+* Review Event Prediction Model 
+Collect 1,600 pieces of data each that participated in and did not participate in the review event.
+
+It collects data by directly determining whether to participate in the review event.
+
+Train the KoELECTRA model with the collected data.
+
+Implement a model that can determine participation in the review event.
+
+
+
+* Review visualization
+Using the Matplotlib library provided by Python.
+
+We implemented a pie graph representing the distribution of stars and a bar graph representing key keywords through the frequency of keywords. 
+In addition, the frequency of keywords was analyzed from the review data collected using the WordCloud library and visualized in cloud form. 
+
+Review data only extract nouns using the Open-Korea-Text Library, a preprocessing morpheme analyzer. After that, the frequency of each keyword was measured, stored in the form of a dictionary, and visualized.
+
+***
+
 ### Preprocessing
 
 Using pykospacing library ( spacing preprocessing )
@@ -115,32 +169,3 @@ There are too many differences in the proportion of negative and positive data (
 
 
 ***
-### Photo anlaysis
-
-Using Tesseract OCR
-
-Target Image : with "서비스 왔어요" stickers
-
-
-image preprocess :
-
-- Using OpenCV
-
-- Using canny to divide regions according to image shading
-
-- Cut only the area with review stickers
-
-- Using adaptiveThreshold
-
-- Noise cancellation using Gaussian filters
-
-- Morphology operations CLOSE and OPEN to eliminate secondary noise
-
-- Change value of blocksize (repeat)
-
-Result -> It has been confirmed that "서비스 왔어요" is correctly recognized when blockSize is between 429 and 451.
-
-it is necessary to recognize and designate review event participation stickers in the original photo and separate them separately.
-***
-
-
