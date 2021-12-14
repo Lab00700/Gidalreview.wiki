@@ -2,7 +2,7 @@
 
 # 기달리뷰 Project  
 
-<img src="/git_img/main.PNG">
+![graph](https://user-images.githubusercontent.com/65732337/145998167-08a859ac-8b9c-4d63-8016-8e40f20c7c68.png)
 
 **'기달리뷰' implies that we will improve the review, so wait!**
 
