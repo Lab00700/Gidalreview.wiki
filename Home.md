@@ -2,7 +2,7 @@
 
 # 기달리뷰 Project  
 
-![graph](https://user-images.githubusercontent.com/65732337/145998167-08a859ac-8b9c-4d63-8016-8e40f20c7c68.png)
+![main](https://user-images.githubusercontent.com/65732337/145998314-816b8d31-4c7b-4346-b608-1d3f87fb26d7.PNG)
 
 **'기달리뷰' implies that we will improve the review, so wait!**
 
@@ -107,7 +107,7 @@ The review analyzer brings restaurant information and reviews stored in the data
 
 * [Finding Similar reviews]
 
-<img src="/git_img/similar_review.PNG">
+![similar_review](https://user-images.githubusercontent.com/65732337/145998438-064baafa-a10b-4052-b140-7020dc5951d1.PNG)
 
 The process of obtaining similar reviews is as follows.
 
@@ -124,7 +124,7 @@ Sort in order of high similarity.
 
 * [Star ratings prediction model]
 
-<img src="/git_img/star_prediction.PNG">
+![star_prediction](https://user-images.githubusercontent.com/65732337/145998443-69e14758-b73e-4623-9cd2-ff9809e1aa89.PNG)
 
 We checked which words were detected in each review to derive the prediction star ratings of the review, and how often each word was used. 
 
@@ -136,7 +136,7 @@ The word dictionary was created using TF-IDF techniques.
 
 * [Review Event Prediction Model]
 
-<img src="/git_img/review_event_prediction.PNG">
+![review_event_prediction](https://user-images.githubusercontent.com/65732337/145998317-7bdfbf42-1fe5-4445-ba37-df6dea7d2614.png)
 
 By predicting the participation in the review event as high and low, a filtering function and alignment function were implemented that only the selected prediction results can be viewed using the prediction results.
 
@@ -150,9 +150,8 @@ Train the KoELECTRA model with the collected data.
 
 
 * [Review visualization]
-
-<img src="/git_img/bar_graph.PNG">
-<img src="/git_img/wordcloud.PNG">
+![graph](https://user-images.githubusercontent.com/65732337/145998309-5d510396-db93-4c9b-a120-fb175c61fdd5.png)
+![wordcloud](https://user-images.githubusercontent.com/65732337/145998330-0931ed5f-9754-4ce9-81cc-4c55ea9c9b25.png)
 
 Using the Matplotlib library provided by Python.
 
