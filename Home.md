@@ -2,7 +2,7 @@
 
 # 기달리뷰 Project  
 
-![system_structure](./git_img/main.png)
+![main](./git_img/main.png)
 
 **'기달리뷰' implies that we will improve the review, so wait!**
 
@@ -103,10 +103,11 @@ Crawling Target Data
 ### Review analyzer
 The review analyzer brings restaurant information and reviews stored in the database to process natural language using a pre-produced word dictionary, and gives predictive ratings, possibility of participating in review events, and keyword analysis results through implemented models and algorithms.
 
+<br>
 
 * [Finding Similar reviews]
 
-![system_structure](./git_img/similar_review.png)
+![similar_review](./git_img/similar_review.png)
 
 The process of obtaining similar reviews is as follows.
 
@@ -118,11 +119,12 @@ Find cosine similarity between reviews.
 
 Sort in order of high similarity.
 
+<br>
 
 
 * [Star ratings prediction model]
 
-![system_structure](./git_img/star_prediction.png)
+![star_prediction](./git_img/star_prediction.png)
 
 We checked which words were detected in each review to derive the prediction star ratings of the review, and how often each word was used. 
 
@@ -130,10 +132,11 @@ Based on restaurants, based on categories, franchises were classified and extrac
 
 The word dictionary was created using TF-IDF techniques.
 
+<br>
 
 * [Review Event Prediction Model]
 
-![system_structure](./git_img/review_event_prediction.png)
+![review_event_prediction](./git_img/review_event_prediction.png)
 
 By predicting the participation in the review event as high and low, a filtering function and alignment function were implemented that only the selected prediction results can be viewed using the prediction results.
 
@@ -143,12 +146,13 @@ It collects data by directly determining whether to participate in the review ev
 
 Train the KoELECTRA model with the collected data.
 
+<br>
 
 
 * [Review visualization]
 
-![system_structure](./git_img/bar_graph.png)
-![system_structure](./git_img/wordcloud.png)
+![bar_graph](./git_img/bar_graph.png)
+![wordcloud](./git_img/wordcloud.png)
 
 Using the Matplotlib library provided by Python.
 
