@@ -57,7 +57,7 @@ Consumers expect to use delivery apps more quickly and accurately through credib
 
 ## System structure
 
-<img src="/git_img/system_structure.PNG">
+![system_structure](https://user-images.githubusercontent.com/65732337/145998326-a4d8ce13-4e3d-4356-ad6a-b46b0cc3a348.PNG)
 
 It's the overall structure of the "기달리뷰" system. 
 
@@ -150,9 +150,6 @@ Train the KoELECTRA model with the collected data.
 
 
 * [Review visualization]
-![graph](https://user-images.githubusercontent.com/65732337/145998309-5d510396-db93-4c9b-a120-fb175c61fdd5.png)
-![wordcloud](https://user-images.githubusercontent.com/65732337/145998330-0931ed5f-9754-4ce9-81cc-4c55ea9c9b25.png)
-
 Using the Matplotlib library provided by Python.
 
 We implemented a bar graph representing key keywords through the frequency of keywords. 
