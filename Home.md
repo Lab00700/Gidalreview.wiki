@@ -22,22 +22,3 @@
 ## [4. Used library](https://github.com/Lab00700/project/wiki/Used-library) <br>
 ## [5. How to Use](https://github.com/Lab00700/project/wiki/How-to-Use) <br>
 ## [6. Demo video](https://google.com) <br>
-
-***
-
-## Team meeting schedule 
-* During the semester 1: Every Wednesday at 7pm, every Sunday at 9pm
-* During the semester 2: Every Monday at 6pm, every Friday at 5pm
-
-
-## Progress plan
-
-* Winter vacation <br>
-Before the start of the next semester, we will further review the collected data to improve the performance of deep learning models, and provide users with improved review analysis results by adding aesthetic sense and readability of the homepage through CSS, a style sheet language.
-
-<br>
-
-* 2022 semester 1 <br>
-We will do documentation work to distribute to users, make marketing plans, and continue to supplement the system through feedback after actual distribution.
-
-***
