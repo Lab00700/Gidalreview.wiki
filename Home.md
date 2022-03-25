@@ -15,13 +15,6 @@ When you enter the URL of the restaurant you want to analyze reviews, the review
 
 ***
 
-### Member information 
- 
-* 박윤재 zerglisk123@naver.com  
-* 임채윤 lcu1027@gmail.com  
-* 장지아 ghdwndi013@gmail.com
-
-***
 # Contents <br>
 ## [1. Overview](https://github.com/Lab00700/project/wiki/Overview) <br>
 ## [2. Key features](https://github.com/Lab00700/project/wiki/Key-features) <br>
@@ -29,3 +22,11 @@ When you enter the URL of the restaurant you want to analyze reviews, the review
 ## [4. Used library](https://github.com/Lab00700/project/wiki/Used-library) <br>
 ## [5. How to Use](https://github.com/Lab00700/project/wiki/How-to-Use) <br>
 ## [6. Demo video](https://google.com) <br>
+
+***
+
+### Member information 
+ 
+* 박윤재 zerglisk123@naver.com  
+* 임채윤 lcu1027@gmail.com  
+* 장지아 ghdwndi013@gmail.com
