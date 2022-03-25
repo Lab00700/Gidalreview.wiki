@@ -6,13 +6,6 @@
 
 **'기달리뷰' implies that we will improve the review, so wait!**
 
-## [1. Overview](https://google.com) <br>
-## [2. Key features](https://google.com) <br>
-## [3. System structure](https://google.com) <br>
-## [4. Used library](https://google.com) <br>
-## [5. How to Use](https://google.com) <br>
-## [6. Demo video](https://google.com) <br>
-
 ***
 
 ### Member information 
@@ -20,6 +13,15 @@
 * 박윤재 zerglisk123@naver.com  
 * 임채윤 lcu1027@gmail.com  
 * 장지아 ghdwndi013@gmail.com
+
+***
+
+## [1. Overview](https://google.com) <br>
+## [2. Key features](https://google.com) <br>
+## [3. System structure](https://google.com) <br>
+## [4. Used library](https://google.com) <br>
+## [5. How to Use](https://google.com) <br>
+## [6. Demo video](https://google.com) <br>
 
 ***
 
