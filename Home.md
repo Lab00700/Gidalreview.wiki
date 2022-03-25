@@ -10,7 +10,7 @@
 
 ### Brief description
 
-This is a web service for review analysis implemented with Django, a Python web framework.
+This is a web service for review analysis implemented with Django, a Python web framework. <br>
 When you enter the URL of the restaurant you want to analyze reviews, the review data is crawled in real time by the automated crawling system. The crawled data derives review analysis results through various libraries and trained deep learning-based models.
 
 ***
