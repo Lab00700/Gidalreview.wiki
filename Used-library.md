@@ -26,19 +26,27 @@ https://github.com/haven-jeon/PyKoSpacing
 	pip install konlpy
 https://konlpy.org/ko/latest/install/
 
+<br>
+
 **hanspell**
 
 https://github.com/9beach/hanspell
+
+<br>
 
 **soynlp**
 
 	pip install soynlp
 https://github.com/lovit/soynlp
 
+<br>
+
 **nltk**
 
 	pip install nltk
 https://www.nltk.org/install.html
+
+<br>
 
 <br>
 
