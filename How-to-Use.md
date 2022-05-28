@@ -35,8 +35,66 @@ There are 10 review data per page. That is, the number of review searches is pag
 <br>
 
 ## Review Analyzer
+The file for data preprocessing is as follows:
+```
+kor_preprocessing.py
+```
 
 <br>
+
+Use a model to predict star ratings in
+```
+predict.py
+```
+
+<br>
+
+Use a model to determine review events in
+```
+reviewEventClassification.ipynb
+```
+The model used a model that was finetuned with koelectra. You can build your model. <br>
+Build a review event classifier through the model.
+```python
+koelectra_finetuned_model_dir = os.path.join('/content/drive/My Drive/',"koelectra-review-finetune.bin") 
+tokenizer = AutoTokenizer.from_pretrained("monologg/koelectra-base-v3-discriminator")
+model = AutoModelForSequenceClassification.from_pretrained("monologg/koelectra-base-v3-discriminator")
+model.load_state_dict(torch.load(koelectra_finetuned_model_dir, map_location=torch.device('cpu')))
+sentiment_classifier = pipeline('sentiment-analysis', tokenizer=tokenizer, model=model)
+```
+Now you can put the review data here.
+```python
+predict_result = sentiment_classifier(review)
+```
+
+<br>
+
+Find the cosine similarity by averaging the word vectors.
+``` 
+findSimilarReview in views.py 
+```
+
+Build a model for vectorizing words.
+```python
+model = Word2Vec(sentences=tokenized_data, vector_size=100, window=2, min_count=5, workers=4, sg=1)
+model.save('word2vec.model')
+```
+
+**make_doc_embed_list** is a function that calculates the vector value of the review by averaging the vector values of the words present in the review. <br>
+**cosine_similarity** is provided by sklearn.
+```python
+document_embedding_list = make_doc_embed_list(model, tokenized_data)  # Find the average of a word vector
+cosine_similarities = cosine_similarity(document_embedding_list, document_embedding_list)
+```
+
+Return new table with 2 similar reviews and each cosine_similarities
+```python
+new_table = pd.DataFrame(
+    columns=['comment', 'star', 'preprocessing_comment', 'similar_comment_1', 'similarity_1', 'similar_comment_2','similarity_2'])
+```
+
+<br>
+
 
 ## Run through Django
 In Gidalreview directory, runs a Command prompt(CMD) and enter the following:
