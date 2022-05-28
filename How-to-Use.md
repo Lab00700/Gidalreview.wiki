@@ -47,7 +47,16 @@ Use a model to predict star ratings in
 ```
 predict.py
 ```
-
+Use the Tfidf Vectorizer provided by sklearn.
+```
+from sklearn.feature_extraction.text import TfidfVectorizer
+```
+Extracts importance proportionally to the frequency of words appearing in the review and uses the model as input data for learning.
+```python
+tfidfVectorizer = TfidfVectorizer()
+tfidf = tfidfVectorizer.fit_transform(review)
+tfidf_df = pd.DataFrame(tfidf.toarray(), columns=tfidfVectorizer.vocabulary_)
+```
 <br>
 
 Use a model to determine review events in
