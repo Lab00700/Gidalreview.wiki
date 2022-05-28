@@ -34,13 +34,13 @@ The review analyzer brings restaurant information and reviews stored in the data
 
 The process of obtaining similar reviews is as follows.
 
-Vectorize the tokenized word through the Word2Vec technique.
+1. Vectorize the tokenized word through the Word2Vec technique.
 
-Calculate the average of word vectors through the Document embedding technique.
+2. Calculate the average of word vectors through the Document embedding technique.
 
-Find cosine similarity between reviews.
+3. Find cosine similarity between reviews.
 
-Sort in order of high similarity.
+4. Sort in order of high similarity.
 
 <br>
 
