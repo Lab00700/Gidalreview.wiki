@@ -56,38 +56,54 @@ https://www.nltk.org/install.html
 	pip install numpy
 https://numpy.org/install/
 
+<br>
+
 **pandas**
 
 	pip install pandas
 https://pandas.pydata.org/getting_started.html
+
+<br>
 
 **gensim**
 
 	pip install --upgrade gensim
 https://radimrehurek.com/gensim/intro.html?highlight=install#installation
 
+<br>
+
 **sklearn**
 
 	pip install -U scikit-learn
 https://scikit-learn.org/stable/install.html
 
-**torch **
+<br>
 
+**torch**
+<br>
 https://pytorch.org/get-started/locally/
 
-**Transformers **
+<br>
+
+**Transformers**
 
 	pip install transformers
 https://github.com/huggingface/transformers
 
-**Koelectra**
+<br>
 
+**Koelectra**
+<br>
 https://github.com/monologg/KoELECTRA
+
+<br>
 
 **wordcloud**
 
 	pip install wordcloud
 https://pypi.org/project/wordcloud/
+
+<br>
 
 **matplotlib**
 
