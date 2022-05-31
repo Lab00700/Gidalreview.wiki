@@ -21,7 +21,7 @@ When you enter the URL of the restaurant you want to analyze reviews, the review
 ## [3. System structure](https://github.com/Lab00700/project/wiki/System-structure) <br>
 ## [4. Used library](https://github.com/Lab00700/project/wiki/Used-library) <br>
 ## [5. How to Use](https://github.com/Lab00700/project/wiki/How-to-Use) <br>
-## [6. Document](https://github.com/Lab00700/project/wiki/Document) <br>
+## [6. Document](https://github.com/Lab00700/Gidalreview/blob/main/Document.pdf) <br>
 
 ***
 
