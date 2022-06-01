@@ -1,6 +1,6 @@
 # Access to a Domain Address
 ### Click here to use 기달리뷰 
-### 💁 http://gidalreview.kro.kr
+### 💁 http://gidalreview.kro.kr:8080
 
 <br>
 
